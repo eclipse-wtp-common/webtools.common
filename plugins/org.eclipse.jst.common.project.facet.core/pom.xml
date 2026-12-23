@@ -21,6 +21,6 @@
 
   <groupId>org.eclipse.webtools.common</groupId>
   <artifactId>org.eclipse.jst.common.project.facet.core</artifactId>
-  <version>1.13.300-SNAPSHOT</version>
+  <version>1.13.400-SNAPSHOT</version>
   <packaging>eclipse-plugin</packaging>
 </project>

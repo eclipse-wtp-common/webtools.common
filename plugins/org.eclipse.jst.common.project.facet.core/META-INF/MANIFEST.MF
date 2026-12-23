@@ -4,7 +4,7 @@ Bundle-Vendor: %providerName
 Bundle-Name: %pluginName
 Automatic-Module-Name: org.eclipse.jst.common.project.facet.core
 Bundle-SymbolicName: org.eclipse.jst.common.project.facet.core; singleton:=true
-Bundle-Version: 1.13.300.qualifier
+Bundle-Version: 1.13.400.qualifier
 Bundle-ClassPath: .
 Bundle-Localization: plugin
 Export-Package: org.eclipse.jst.common.project.facet.core,

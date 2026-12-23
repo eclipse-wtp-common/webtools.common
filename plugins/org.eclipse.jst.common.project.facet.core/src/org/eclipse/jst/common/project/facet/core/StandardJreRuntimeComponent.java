@@ -57,6 +57,9 @@ public final class StandardJreRuntimeComponent
     public static final IRuntimeComponentVersion VERSION_24 = TYPE.getVersion( "24" ); //$NON-NLS-1$
     public static final IRuntimeComponentVersion VERSION_25 = TYPE.getVersion( "25" ); //$NON-NLS-1$
     public static final IRuntimeComponentVersion VERSION_26 = TYPE.getVersion( "26" ); //$NON-NLS-1$
+    public static final IRuntimeComponentVersion VERSION_27 = TYPE.getVersion( "27" ); //$NON-NLS-1$
+    public static final IRuntimeComponentVersion VERSION_28 = TYPE.getVersion( "28" ); //$NON-NLS-1$
+    public static final IRuntimeComponentVersion VERSION_29 = TYPE.getVersion( "29" ); //$NON-NLS-1$
 
     @Deprecated
     public static final IRuntimeComponentVersion VERSION_5_0 = VERSION_1_5;
@@ -81,11 +84,22 @@ public final class StandardJreRuntimeComponent
         
 
         /* Handle null, then LTS versions, then remaining versions backwards */
-        if ( jvmver == null ) 
+        if (jvmver == null )
         {
-            rcv = StandardJreRuntimeComponent.VERSION_21;
+        	rcv = StandardJreRuntimeComponent.VERSION_25;
+        	
+        	// Don't forget to update that to Java 29 as soon it is available.
+        	// rcv = StandardJreRuntimeComponent.VERSION_29;
         }
-        else if ( jvmver.startsWith( "21" ) ) //$NON-NLS-1$
+        else if( jvmver.startsWith( "29" ) ) //$NON-NLS-1$
+        {
+            rcv = StandardJreRuntimeComponent.VERSION_29;
+        }
+        else if( jvmver.startsWith( "25" ) ) //$NON-NLS-1$
+        {
+            rcv = StandardJreRuntimeComponent.VERSION_25;
+        }
+        else if( jvmver.startsWith( "21" ) ) //$NON-NLS-1$
         {
             rcv = StandardJreRuntimeComponent.VERSION_21;
         }
@@ -101,13 +115,17 @@ public final class StandardJreRuntimeComponent
         {
         	rcv = StandardJreRuntimeComponent.VERSION_1_8;
         }
+        else if( jvmver.startsWith( "28" ) ) //$NON-NLS-1$
+        {
+            rcv = StandardJreRuntimeComponent.VERSION_28;
+        }
+        else if( jvmver.startsWith( "27" ) ) //$NON-NLS-1$
+        {
+            rcv = StandardJreRuntimeComponent.VERSION_27;
+        }
         else if( jvmver.startsWith( "26" ) ) //$NON-NLS-1$
         {
             rcv = StandardJreRuntimeComponent.VERSION_26;
-        }
-        else if( jvmver.startsWith( "25" ) ) //$NON-NLS-1$
-        {
-            rcv = StandardJreRuntimeComponent.VERSION_25;
         }
         else if( jvmver.startsWith( "24" ) ) //$NON-NLS-1$
         {
