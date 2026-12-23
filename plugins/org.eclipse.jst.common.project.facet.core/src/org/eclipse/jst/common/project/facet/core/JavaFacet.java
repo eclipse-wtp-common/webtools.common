@@ -11,6 +11,7 @@
  *    John Collier - Java 10-11, 13-15 support
  *    Leon Keuroglian - Java 12 support
  *    Nitin Dahyabhai - Java 12, 16, 17-26 declarations
+ *    Chris masked - Java 26-29 declarations
  ******************************************************************************/
 
 package org.eclipse.jst.common.project.facet.core;
@@ -56,6 +57,9 @@ public final class JavaFacet
     public static final IProjectFacetVersion VERSION_24 = FACET.getVersion( "24" ); //$NON-NLS-1$
     public static final IProjectFacetVersion VERSION_25 = FACET.getVersion( "25" ); //$NON-NLS-1$
     public static final IProjectFacetVersion VERSION_26 = FACET.getVersion( "26" ); //$NON-NLS-1$
+    public static final IProjectFacetVersion VERSION_27 = FACET.getVersion( "27" ); //$NON-NLS-1$
+    public static final IProjectFacetVersion VERSION_28 = FACET.getVersion( "28" ); //$NON-NLS-1$
+    public static final IProjectFacetVersion VERSION_29 = FACET.getVersion( "29" ); //$NON-NLS-1$
 
     @Deprecated
     public static final IProjectFacetVersion JAVA_13 = VERSION_1_3;

@@ -11,6 +11,7 @@
  *    John Collier - Java 10-11, 13-15 support
  *    Leon Keuroglian - Java 12 support
  *    Nitin Dahyabhai - Java 16-26 declarations
+ *    Chris masked - Java 26-29 declarations
  ******************************************************************************/
 
 package org.eclipse.jst.common.project.facet.core.internal;
@@ -83,6 +84,9 @@ public final class JavaFacetUtil
         FACET_VER_TO_EXEC_ENV.put( JavaFacet.VERSION_24, "JavaSE-24" ); //$NON-NLS-1$
         FACET_VER_TO_EXEC_ENV.put( JavaFacet.VERSION_25, "JavaSE-25" ); //$NON-NLS-1$
         FACET_VER_TO_EXEC_ENV.put( JavaFacet.VERSION_26, "JavaSE-26" ); //$NON-NLS-1$
+        FACET_VER_TO_EXEC_ENV.put( JavaFacet.VERSION_27, "JavaSE-27" ); //$NON-NLS-1$
+        FACET_VER_TO_EXEC_ENV.put( JavaFacet.VERSION_28, "JavaSE-28" ); //$NON-NLS-1$
+        FACET_VER_TO_EXEC_ENV.put( JavaFacet.VERSION_29, "JavaSE-29" ); //$NON-NLS-1$
     }
     
     public static String getCompilerLevel()
